@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>איקס עיגול</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+    <section class="card">
+
+      <div class="game-layout">
+
+        <!-- אזור המשחק -->
+        <div class="game-area">
+          <h1>איקס-עיגול</h1>
+
+          <div class="topbar">
+            <div class="pill">תור: <span id="turnLabel">X</span></div>
+            <div class="pill">זמן למהלך: <span id="timeLeft">30</span> שניות</div>
+          </div>
+
+          <div class="message">
+            <strong id="messageStrong">תורך לשחק</strong>
+            <div id="messageSub">לחצי על ריבוע כדי לשים סימן</div>
+          </div>
+
+          <div class="board" id="board"></div>
+
+          <button id="newGameBtn" type="button">משחק חדש</button>
+        </div>
+
+        <!-- כללי המשחק בצד -->
+        <aside class="rules">
+          <h2><b>כללי המשחק</b></h2>
+          <ul>
+            <li>הלוח הוא 3×3 (9 ריבועים).</li>
+            <li>X מתחיל ראשון, אחריו O.</li>
+            <li>בכל תור לוחצים על ריבוע פנוי ומסמנים אותו.</li>
+            <li>3 סימנים זהים ברצף (שורה/עמודה/אלכסון) = ניצחון.</li>
+            <li>אם הלוח מלא ואין מנצח – זה תיקו.</li>
+            <li>לכל מהלך יש 30 שניות. אם הזמן נגמר – <b>YOU LOSE!</b> והמשחק מתחיל מחדש.</li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Popup לתוצאה (ניצחון/תיקו/הפסד זמן) -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <h1 id="popupTitle">---</h1>
+      <p id="popupSub">---</p>
+      <button id="popupNewGameBtn" type="button">משחק חדש</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
