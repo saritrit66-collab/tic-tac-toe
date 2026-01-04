@@ -51,5 +51,3 @@ During the game, the user can see:
 
 ---
 
-## Notes
-This project was written independently and follows the assignment requirements, with emphasis on clean structure, user experience, and clear visual design.
